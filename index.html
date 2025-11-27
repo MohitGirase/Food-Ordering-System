@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Ordering System</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="left-panel" id="left-panel">
+        <div class="information" id="restaurant-info-section">
+            <div class="restaurant-image">
+                <img src="assets/restaurant-image.png" alt="Restaurant Logo"></img>
+            </div>
+            <div class="restaurant-name">
+                <h1 class="info-header">Your Restaurant Name</h1>
+            </div>
+            <div class="restaurant-slogan">
+                <h2>Your slogan</h2>
+            </div>
+        </div>
+        <div class="information" id="quick-links-section">
+            <div class="links">
+                <div class="link-header">
+                    <h1 class="info-header">Quick Links</h1>
+                </div>
+                <ul class="links-list">
+                    <li class="list-item">
+                        <a href="" class="list-item">Home</a>
+                    </li>
+                    <li class="list-item">
+                        <a href="" class="list-item">Your Orders</a>
+                    </li>
+                    <li class="list-item">
+                        <a href="" class="list-item">Wallet</a>
+                    </li>
+                    <li class="list-item">
+                        <a href="" class="list-item">Profile</a>
+                    </li>
+                    <li class="list-item">
+                        <a href="" class="list-item">Logout</a>
+                    </li>
+                    <li onclick="secondScreen()" class="list-item">
+                        <a class="list-item">Menu/Second Screen</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="information" id="about-us-section">
+            <div class="about-us">
+                <div class="about-header">
+                    <h1 class="info-header">More About Us</h1>
+                </div>
+                <ul class="about-us-list">
+                    <li class="list-item">
+                        <a href="" class="list-item">Our Blog</a>
+                    </li>
+                    <li class="list-item">
+                        <a href="" class="list-item">Upcoming Dishes</a>
+                    </li>
+                    <li class="list-item">
+                        <a href="" class="list-item">Our Story</a>
+                    </li>
+                    <li class="list-item">
+                        <a href="" class="list-item">Social Media Links</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="main-panel">
+        <div class="navbar">
+            <div class="hamburger-menu" id="hamburger-menu">
+                ☰
+            </div>
+            <div class="search-bar">
+                <img src="assets/search.png"></img>
+                <input type="text" id="search" placeholder="Search Food Item">
+            </div>
+            <div class="signup">
+                <button class="navbar-btn" id="signup-btn">Signup</button>
+            </div>
+            <div class="login">
+                <button class="navbar-btn" id="login-btn">Login</button>
+            </div>  
+            <div class="logo">
+                <img src="assets/logo.png" alt="App Logo"></img>
+            </div>
+        </div>
+        <div id="main-flex-container">
+            <img src="assets/main-flex.png" alt="" class="main-flex">
+        </div>
+        <div class="menu-container">
+            <h1 class="menu-header">Menu</h1>
+            <div class="menu-items">
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

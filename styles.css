@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+
+/* Left Panel Styles */
+
+.left-panel{
+    width: 20%;
+    height: 100vh;
+    background-color: #0C0E10;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+    transition: transform 0.3s ease-in-out;
+    overflow-y: auto; 
+}
+
+.information{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.restaurant-name, .restaurant-slogan, .link-header, .about-header{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.restaurant-image{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.restaurant-image img{
+    width: 70%;
+}
+
+.info-header{
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.restaurant-slogan h2{
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: #FF2424;
+}
+
+.links-list, .about-us-list{
+    text-decoration: none;
+    list-style: number;
+    margin: 15px;
+}
+
+.list-item {
+    text-decoration: none;
+    margin-left: 15px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.list-item:hover {
+    color: #FF2424;
+}
+
+#quick-links-section, #restaurant-info-section {
+    border-bottom: 1px solid #141618;
+}
+
+/* Main Panel Styles */
+.main-panel{
+    margin-left: 20%;
+    width: 80%;
+    height: 100%;
+    min-height: 100vh;
+    background-color: #141618;
+    transition: margin-left 0.3s ease-in-out, width 0.3s ease-in-out;
+}
+
+.navbar{
+    width: 100%;
+    height: 60px;
+    background-color: #1C2025;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 500;
+}
+
+.hamburger-menu{
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: white;
+    user-select: none;
+}
+
+.search-bar{
+    background-color: #272A30;
+    width: 70%;
+    height : 35px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 15px;
+    padding: 0px 10px;
+}
+
+.search-bar img{
+    width: 20px;
+    height: 20px;
+}
+#search{
+    border: none;
+    background-color: #272A30;
+    font-size: 0.8rem;
+    color: #878787;
+    width: 100%;
+}
+
+#search:focus{
+    outline: none;
+}
+
+.signup,.login{
+    width: 10%;
+    height: 35px;
+}
+.navbar-btn{
+    font-size: 0.8rem;
+    font-weight: 400;
+    width: 100%;
+    height: 100%;
+    background-color: #FF2424;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.logo img{
+    width: 40px;
+    height: auto;
+}
+
+#main-flex-container{
+    width: 100%;
+    padding: 20px;
+    padding-bottom: 0px;
+}
+
+.main-flex{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.menu-container{
+    width: 100%;
+    padding: 30px;
+}
+
+.menu-header{
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.menu-items{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 0px;
+}
+
+.menu-item{
+    display: flex;
+    flex-direction: column;
+    background-color: #1C2025;
+    padding: 10px;
+    border-radius: 10px;
+    transition: transform 0.2s;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.menu-image{
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.menu-image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.menu-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.menu-text{
+    display: flex;
+    flex-direction: column;
+    padding: 0 5px;;
+}
+
+.menu-name{
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.menu-price{
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.add-Btn {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.add-Btn img{
+    width: 30px;
+    height: 30px;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 900;
+}
+
+@media screen and (max-width: 1024px) {
+    .menu-items {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 768px) {
+            
+    /* Hide sidebar by default */
+    .left-panel {
+        width: 280px;
+        transform: translateX(-100%);
+        box-shadow: 2px 0 10px rgba(0,0,0,0.5);
+    }
+
+    /* Class to slide sidebar in */
+    .left-panel.active {
+        transform: translateX(0);
+    }
+
+    /* Make main panel full width */
+    .main-panel {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    /* Show Hamburger */
+    .hamburger-menu {
+        display: block;
+    }
+
+    /* Adjust Navbar layout */
+    .navbar {
+        padding: 0 15px;
+        gap: 10px;
+    }
+
+    .logo {
+        display: none; /* Hide logo on small mobile to save space, or make smaller */
+    }
+
+    .search-bar {
+        width: 100%; /* Take remaining space */
+    }
+
+    /* Hide Signup/Login text buttons on very small screens, 
+        or perhaps hide one of them. For now, let's stack them or reduce size */
+    .navbar-btn {
+        padding: 0 10px;
+        font-size: 0.7rem;
+        width: auto;
+    }
+
+    /* Menu Grid becomes 1 column */
+    .menu-items {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-container {
+        padding: 0 15px;
+    }
+    
+    .main-flex-container {
+        padding: 15px;
+    }
+    
+    /* Show overlay when menu is active */
+    .overlay.active {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .navbar-btn {
+        display: none; /* Hide login buttons on very small screens to prioritize search */
+    }
+    
+    .search-bar {
+        width: 100%;
+    }
+}
